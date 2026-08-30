@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #222;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 420px;
+    max-width: 90%;
+
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+
+    text-align: center;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+input[type="number"] {
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 7px;
+
+    font-size: 16px;
+
+    outline: none;
+
+    margin-bottom: 12px;
+}
+
+input[type="number"]:focus {
+    border-color: #3157d5;
+}
+
+#subt {
+    width: 100%;
+
+    padding: 12px;
+
+    border: none;
+    border-radius: 7px;
+
+    background: #3157d5;
+    color: white;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+#subt:hover {
+    background: #2648b8;
+}
+
+#subt:disabled {
+    background: #aaa;
+    cursor: not-allowed;
+}
+
+.resultParas {
+    margin-top: 25px;
+}
+
+.resultParas p {
+    margin: 10px 0;
+}
+
+.guesses {
+    color: #3157d5;
+    font-weight: bold;
+}
+
+.lastResult {
+    font-weight: bold;
+}
+
+.lowOrHi h2 {
+    margin-top: 18px;
+    font-size: 18px;
+}
+
+.new-game {
+    margin-top: 20px;
+}
+
+#newGame {
+    padding: 10px 16px;
+
+    border: none;
+    border-radius: 7px;
+
+    background: #222;
+    color: white;
+
+    font-size: 15px;
+
+    cursor: pointer;
+}
+
+#newGame:hover {
+    background: #444;
+}
+
+@media (max-width: 500px) {
+
+    .container {
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+}
